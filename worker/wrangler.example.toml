@@ -1,0 +1,16 @@
+# Knoserve Cloudflare Worker Configuration
+# Copy this file to wrangler.toml and fill in your values
+
+name = "knoserve-worker"
+main = "index.js"
+compatibility_date = "2026-03-01"
+
+# Uncomment and configure for your domain
+# routes = [
+#   { pattern = "yourdomain.com/*", zone_name = "yourdomain.com" }
+# ]
+
+# Optional: KV namespace for caching Knoserve documents
+# [[kv_namespaces]]
+# binding = "KNOSERVE_CACHE"
+# id = "your-kv-namespace-id"
